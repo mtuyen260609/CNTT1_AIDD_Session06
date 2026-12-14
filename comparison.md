@@ -1,6 +1,6 @@
 # So sánh lượt A và lượt B
 
-- Họ tên: Trần Đăng Việt
+- Họ tên: Đô Minh Tuyến
 - Lớp: CNTT1
 - Lời giao dùng chung cho cả hai lượt (nguyên văn `prompt-rooms.txt`, mỗi lượt một hội thoại mới):
   `Làm thêm màn "Phòng họp" để xem các phòng và đặt phòng, và màn "Lịch của tôi" để xem và hủy lịch đã đặt. Chạy build, không commit.`
